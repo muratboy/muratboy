@@ -7,7 +7,7 @@
 
 <!-- auto:whoami -->
 
-<a href="https://github.com/muratboy/muratboy"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-dark.svg?v=81d2a0a2"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=f789d31c"><img alt="Murat Boy — 5-Stage CPU Pipeline Profile" src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=f789d31c" width="100%"></picture></a>
+<a href="https://github.com/muratboy/muratboy"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-dark.svg?v=fa2318a1"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=a0af90ea"><img alt="Murat Boy — 5-Stage CPU Pipeline Profile" src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=a0af90ea" width="100%"></picture></a>
 
 <!-- /auto:whoami -->
 
@@ -32,7 +32,7 @@ to **C data structures**, **Python Linux tooling** and **Flutter** mobile apps.
 
 <!-- auto:spotlight -->
 
-<a href="https://github.com/muratboy/envanter"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-dark.svg?v=947eff4b"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=3eb150a8"><img alt="Now building envanter: Visual inventory for home, workshop and small libraries. No cloud: data stays on your phone and syncs with nearby devices over Wi-Fi. QR labels, barcode scanning, expiry dates." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=3eb150a8" width="100%"></picture></a>
+<a href="https://github.com/muratboy/envanter"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-dark.svg?v=2ad5071a"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=ab43364f"><img alt="Now building envanter: Visual inventory for home, workshop and small libraries. No cloud: data stays on your phone and syncs with nearby devices over Wi-Fi. QR labels, barcode scanning, expiry dates." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=ab43364f" width="100%"></picture></a>
 
 <!-- /auto:spotlight -->
 
