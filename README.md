@@ -7,7 +7,7 @@
 
 <!-- auto:whoami -->
 
-<a href="https://github.com/muratboy/muratboy"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-dark.svg?v=3fbf96b4"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=4aa6b497"><img alt="Murat Boy — 5-Stage CPU Pipeline Profile" src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=4aa6b497" width="100%"></picture></a>
+<a href="https://github.com/muratboy/muratboy"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-dark.svg?v=70fc55ac"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=ec780262"><img alt="Murat Boy — 5-Stage CPU Pipeline Profile" src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=ec780262" width="100%"></picture></a>
 
 <!-- /auto:whoami -->
 
@@ -16,7 +16,7 @@
 **Architecture-first software engineering:** from hardware registers, **MIPS assembly** and **multicore processor simulation**<br>
 to **C data structures**, **Python Linux tooling** and **Flutter** mobile apps.
 
-<a href="https://plexuschoroideus.blogspot.com">✍️&nbsp;Blog (Sella Turcica)</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/muratboy?tab=repositories">📦&nbsp;All Repositories</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/muratboy/bilge">⚡&nbsp;Active Thread: bilge</a>
+<a href="https://plexuschoroideus.blogspot.com">✍️&nbsp;Blog (Sella Turcica)</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/muratboy?tab=repositories">📦&nbsp;All Repositories</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/muratboy/petek">⚡&nbsp;Active Thread: petek</a>
 
 <br>
 
@@ -32,7 +32,7 @@ to **C data structures**, **Python Linux tooling** and **Flutter** mobile apps.
 
 <!-- auto:spotlight -->
 
-<a href="https://github.com/muratboy/bilge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-dark.svg?v=50a606a3"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=15549af7"><img alt="Now building bilge: Learn any topic level by level, through play. Any AI chat writes the course from a template, Bilge turns it into lessons. Offline Android app with no ads, accounts or tracking." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=15549af7" width="100%"></picture></a>
+<a href="https://github.com/muratboy/petek"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-dark.svg?v=9e289186"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=e4bf308d"><img alt="Now building petek: Türkçe programlama dili — doğru ondalık hesap, öğreten hata iletileri, etkileşimli öğretici, defter, dil sunucusu ve yerel kod derleyicisi." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=e4bf308d" width="100%"></picture></a>
 
 <!-- /auto:spotlight -->
 
@@ -43,21 +43,22 @@ to **C data structures**, **Python Linux tooling** and **Flutter** mobile apps.
 <p align="center">
 <a href="https://github.com/muratboy/Bilgisayar-Organizasyonu_Mibs-Assembly-Ornekleri"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-bilgisayar-organizasyonu-mibs-assembly-ornekleri-dark.svg?v=100eef17"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-bilgisayar-organizasyonu-mibs-assembly-ornekleri-light.svg?v=caae43ee"><img alt="Bilgisayar-Organizasyonu_Mibs-Assembly-Ornekleri: Computer organization - Mibs assembly examples" src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-bilgisayar-organizasyonu-mibs-assembly-ornekleri-light.svg?v=caae43ee" width="49%"></picture></a> <a href="https://github.com/muratboy/Veri-Yapilari"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-veri-yapilari-dark.svg?v=6c1fd1fc"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-veri-yapilari-light.svg?v=20c6b603"><img alt="Veri-Yapilari: Data structures with C" src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-veri-yapilari-light.svg?v=20c6b603" width="49%"></picture></a>
 <br>
-<a href="https://github.com/muratboy/distronomad"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-distronomad-dark.svg?v=a2239df9"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-distronomad-light.svg?v=8e6a89f4"><img alt="distronomad: TUI/CLI tool to back up packages, settings and personal files before switching Linux distributions and restore them on the new system." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-distronomad-light.svg?v=8e6a89f4" width="49%"></picture></a> <a href="https://github.com/muratboy/seyir"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-seyir-dark.svg?v=a58df1ce"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-seyir-light.svg?v=2709c5eb"><img alt="seyir: Offline Android app for tracking activities, habits and goals: just log what you did, and your goals progress on their own." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-seyir-light.svg?v=2709c5eb" width="49%"></picture></a>
+<a href="https://github.com/muratboy/distronomad"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-distronomad-dark.svg?v=a2239df9"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-distronomad-light.svg?v=8e6a89f4"><img alt="distronomad: TUI/CLI tool to back up packages, settings and personal files before switching Linux distributions and restore them on the new system." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-distronomad-light.svg?v=8e6a89f4" width="49%"></picture></a> <a href="https://github.com/muratboy/bilge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-bilge-dark.svg?v=8654716f"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-bilge-light.svg?v=68745796"><img alt="bilge: Learn any topic level by level, through play. Any AI chat writes the course from a template, Bilge turns it into lessons. Offline Android app with no ads, accounts or tracking." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-bilge-light.svg?v=68745796" width="49%"></picture></a>
 <br>
-<a href="https://github.com/muratboy/envanter"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-envanter-dark.svg?v=40c1a0d6"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-envanter-light.svg?v=74f27250"><img alt="envanter: Visual inventory for home, workshop and small libraries. No cloud: data stays on your phone and syncs with nearby devices over Wi-Fi. QR labels, barcode scanning, expiry dates." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-envanter-light.svg?v=74f27250" width="49%"></picture></a> <a href="https://github.com/muratboy/nlp-project"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-nlp-project-dark.svg?v=23b8191e"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-nlp-project-light.svg?v=6fa7cb9c"><img alt="nlp-project: Keyword extraction with NLP" src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-nlp-project-light.svg?v=6fa7cb9c" width="49%"></picture></a>
+<a href="https://github.com/muratboy/seyir"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-seyir-dark.svg?v=a58df1ce"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-seyir-light.svg?v=2709c5eb"><img alt="seyir: Offline Android app for tracking activities, habits and goals: just log what you did, and your goals progress on their own." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-seyir-light.svg?v=2709c5eb" width="49%"></picture></a> <a href="https://github.com/muratboy/envanter"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-envanter-dark.svg?v=40c1a0d6"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-envanter-light.svg?v=74f27250"><img alt="envanter: Visual inventory for home, workshop and small libraries. No cloud: data stays on your phone and syncs with nearby devices over Wi-Fi. QR labels, barcode scanning, expiry dates." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/card-envanter-light.svg?v=74f27250" width="49%"></picture></a>
 </p>
 
 <!-- /auto:featured -->
 
 <details>
-<summary><b>Main Memory Map (`0x0000` – `0xFFFF`)</b> — all 14 public repositories</summary>
+<summary><b>Main Memory Map (`0x0000` – `0xFFFF`)</b> — all 15 public repositories</summary>
 <br>
 
 <!-- auto:projects -->
 
 | Project | About | Language | ★ | Updated |
 |:--|:--|:--|--:|:--:|
+| [petek](https://github.com/muratboy/petek) | Türkçe programlama dili — doğru ondalık hesap, öğreten hata iletileri… | Python |  | 2026 |
 | [bilge](https://github.com/muratboy/bilge) | Learn any topic level by level, through play. Any AI chat writes the co… | Dart |  | 2026 |
 | [distronomad](https://github.com/muratboy/distronomad) | TUI/CLI tool to back up packages, settings and personal files before sw… | Python |  | 2026 |
 | [envanter](https://github.com/muratboy/envanter) | Visual inventory for home, workshop and small libraries. No cloud: data… | Dart |  | 2026 |
@@ -85,10 +86,10 @@ Notes (in Turkish) on **Sniper multicore processor simulation**, **interval simu
 
 <!-- auto:writing -->
 
+- [Petek: Türkçe Düşün, Türkçe Yaz — Eğitim Odaklı Türkçe Programlama Dili](https://plexuschoroideus.blogspot.com/2026/12/petek-turkce-dusun-turkce-yaz-egitim.html)
 - [Envanter: Ev, Atölye ve Kütüphane İçin Sunucusuz, Açık Kaynak Görsel Envanter Uygulaması](https://plexuschoroideus.blogspot.com/2026/12/envanter-ev-atolye-ve-kutuphane-icin.html)
 - [Bilge: İstediğin Her Konuda Çevirimdışı ve Özgür Öğrenme Uygulaması](https://plexuschoroideus.blogspot.com/2026/12/bilge-istedigin-her-konuda-cevirimds-ve.html)
 - [Web Crawler](https://plexuschoroideus.blogspot.com/2026/11/web-crawler.html)
-- [VirtualBox içinde sanal MacOS kurma ve ios simulatör çalıştırma](https://plexuschoroideus.blogspot.com/2022/04/virtualbox-icinde-sanal-macos-kurma-ve.html)
 
 <!-- /auto:writing -->
 
