@@ -7,7 +7,7 @@
 
 <!-- auto:whoami -->
 
-<a href="https://github.com/muratboy/muratboy"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-dark.svg?v=b3f78c48"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=ddee12ab"><img alt="Murat Boy — 5-Stage CPU Pipeline Profile" src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=ddee12ab" width="100%"></picture></a>
+<a href="https://github.com/muratboy/muratboy"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-dark.svg?v=eb4b8c8b"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=35fa7386"><img alt="Murat Boy — 5-Stage CPU Pipeline Profile" src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=35fa7386" width="100%"></picture></a>
 
 <!-- /auto:whoami -->
 
@@ -32,7 +32,7 @@ to **C data structures**, **Python Linux tooling** and **Flutter** mobile apps.
 
 <!-- auto:spotlight -->
 
-<a href="https://github.com/muratboy/petek-kutuphaneleri"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-dark.svg?v=22e25e33"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=a31bf502"><img alt="Now building petek-kutuphaneleri: Petek programlama dili için sıfır bağımlılıklı, saf .bal yardımcı kütüphane koleksiyonu." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=a31bf502" width="100%"></picture></a>
+<a href="https://github.com/muratboy/petek-kutuphaneleri"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-dark.svg?v=00c23abe"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=6ccc4b6f"><img alt="Now building petek-kutuphaneleri: Petek programlama dili için sıfır bağımlılıklı, saf .bal yardımcı kütüphane koleksiyonu." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=6ccc4b6f" width="100%"></picture></a>
 
 <!-- /auto:spotlight -->
 
@@ -63,7 +63,7 @@ to **C data structures**, **Python Linux tooling** and **Flutter** mobile apps.
 | [bilge](https://github.com/muratboy/bilge) | Learn any topic level by level, through play. Any AI chat writes the co… | Dart |  | 2026 |
 | [distronomad](https://github.com/muratboy/distronomad) | TUI/CLI tool to back up packages, settings and personal files before sw… | Python |  | 2026 |
 | [envanter](https://github.com/muratboy/envanter) | Visual inventory for home, workshop and small libraries. No cloud: data… | Dart |  | 2026 |
-| [kde-splash-project](https://github.com/muratboy/kde-splash-project) | Two splash screens for KDE Plasma 6: Şafak, a sunrise that follows the… | QML |  | 2026 |
+| [kde-splash-project](https://github.com/muratboy/kde-splash-project) | Two splash screens for KDE Plasma 6: Şafak, a sunrise that follows the… | QML | 1 | 2026 |
 | [seyir](https://github.com/muratboy/seyir) | Offline Android app for tracking activities, habits and goals: just log… | Dart |  | 2026 |
 | [bilge_kurslar](https://github.com/muratboy/bilge_kurslar) | Community starter courses, bundles, and AI course templates (EN &amp; TR) f… | — |  | 2026 |
 | [spider-trap-example](https://github.com/muratboy/spider-trap-example) | Simple spider trap example for demonstration | Python |  | 2026 |
