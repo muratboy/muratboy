@@ -7,7 +7,7 @@
 
 <!-- auto:whoami -->
 
-<a href="https://github.com/muratboy/muratboy"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-dark.svg?v=c66007d3"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=05f7e988"><img alt="Murat Boy — 5-Stage CPU Pipeline Profile" src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=05f7e988" width="100%"></picture></a>
+<a href="https://github.com/muratboy/muratboy"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-dark.svg?v=64d51f43"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=b17f22c9"><img alt="Murat Boy — 5-Stage CPU Pipeline Profile" src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=b17f22c9" width="100%"></picture></a>
 
 <!-- /auto:whoami -->
 
@@ -75,7 +75,7 @@ to **C data structures**, **Python Linux tooling** and **Flutter** mobile apps.
 | [Veri-Yapilari](https://github.com/muratboy/Veri-Yapilari) | Data structures with C | C | 1 | 2018 |
 | [Bilgisayar-Organizasyonu_Mibs-Assembly-Ornekleri](https://github.com/muratboy/Bilgisayar-Organizasyonu_Mibs-Assembly-Ornekleri) | Computer organization - Mibs assembly examples | Assembly | 11 | 2017 |
 
-<sub>Plus 11 forks of projects I learned from — <a href="https://github.com/muratboy?tab=repositories&amp;type=fork">browse them</a>.</sub>
+<sub>Plus 9 forks of projects I learned from — <a href="https://github.com/muratboy?tab=repositories&amp;type=fork">browse them</a>.</sub>
 
 <!-- /auto:projects -->
 
