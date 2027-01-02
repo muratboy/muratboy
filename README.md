@@ -7,7 +7,7 @@
 
 <!-- auto:whoami -->
 
-<a href="https://github.com/muratboy/muratboy"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-dark.svg?v=64d51f43"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=b17f22c9"><img alt="Murat Boy — 5-Stage CPU Pipeline Profile" src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=b17f22c9" width="100%"></picture></a>
+<a href="https://github.com/muratboy/muratboy"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-dark.svg?v=d2ffb50f"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=4c9eb931"><img alt="Murat Boy — 5-Stage CPU Pipeline Profile" src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/pipeline-light.svg?v=4c9eb931" width="100%"></picture></a>
 
 <!-- /auto:whoami -->
 
@@ -16,7 +16,7 @@
 **Architecture-first software engineering:** from hardware registers, **MIPS assembly** and **multicore processor simulation**<br>
 to **C data structures**, **Python Linux tooling** and **Flutter** mobile apps.
 
-<a href="https://plexuschoroideus.blogspot.com">✍️&nbsp;Blog (Sella Turcica)</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/muratboy?tab=repositories">📦&nbsp;All Repositories</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/muratboy/petek">⚡&nbsp;Active Thread: petek</a>
+<a href="https://plexuschoroideus.blogspot.com">✍️&nbsp;Blog (Sella Turcica)</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/muratboy?tab=repositories">📦&nbsp;All Repositories</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://github.com/muratboy/petek-kutuphaneleri">⚡&nbsp;Active Thread: petek-kutuphaneleri</a>
 
 <br>
 
@@ -32,7 +32,7 @@ to **C data structures**, **Python Linux tooling** and **Flutter** mobile apps.
 
 <!-- auto:spotlight -->
 
-<a href="https://github.com/muratboy/petek"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-dark.svg?v=642e72d0"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=768aa030"><img alt="Now building petek: Türkçe programlama dili — doğru ondalık hesap, öğreten hata iletileri, etkileşimli öğretici, defter, dil sunucusu ve yerel kod derleyicisi." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=768aa030" width="100%"></picture></a>
+<a href="https://github.com/muratboy/petek-kutuphaneleri"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-dark.svg?v=22e25e33"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=a31bf502"><img alt="Now building petek-kutuphaneleri: Petek programlama dili için sıfır bağımlılıklı, saf .bal yardımcı kütüphane koleksiyonu." src="https://raw.githubusercontent.com/muratboy/muratboy/main/assets/now-light.svg?v=a31bf502" width="100%"></picture></a>
 
 <!-- /auto:spotlight -->
 
@@ -58,10 +58,10 @@ to **C data structures**, **Python Linux tooling** and **Flutter** mobile apps.
 
 | Project | About | Language | ★ | Updated |
 |:--|:--|:--|--:|:--:|
+| [petek-kutuphaneleri](https://github.com/muratboy/petek-kutuphaneleri) | Petek programlama dili için sıfır bağımlılıklı, saf .bal yardımcı kütüp… | — |  | 2027 |
 | [petek](https://github.com/muratboy/petek) | Türkçe programlama dili — doğru ondalık hesap, öğreten hata iletileri… | Python | 2 | 2026 |
 | [seyir](https://github.com/muratboy/seyir) | Offline Android app for tracking activities, habits and goals: just log… | Dart |  | 2026 |
 | [distronomad](https://github.com/muratboy/distronomad) | TUI/CLI tool to back up packages, settings and personal files before sw… | Python |  | 2026 |
-| [petek-kutuphaneleri](https://github.com/muratboy/petek-kutuphaneleri) | Petek programlama dili için sıfır bağımlılıklı, saf .bal yardımcı kütüp… | — |  | 2026 |
 | [bilge](https://github.com/muratboy/bilge) | Learn any topic level by level, through play. Any AI chat writes the co… | Dart |  | 2026 |
 | [envanter](https://github.com/muratboy/envanter) | Visual inventory for home, workshop and small libraries. No cloud: data… | Dart |  | 2026 |
 | [kde-splash-project](https://github.com/muratboy/kde-splash-project) | Two splash screens for KDE Plasma 6: Şafak, a sunrise that follows the… | QML | 2 | 2026 |
